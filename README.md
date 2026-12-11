@@ -2,7 +2,7 @@
 
 <img src="screenshots/espada.png" width="160" alt="Espada de diamante">
 
-# Touch-Dz.7
+# Touch-Dz.7 · Indicador de toque para Android
 
 **Troca a bolinha do "Mostrar toques" pela espada de diamante do Minecraft.**
 
@@ -13,6 +13,17 @@
 </div>
 
 ---
+
+## Requisitos
+
+- Root ou temp root com suporte a módulos
+- Android 9 ou superior
+
+| Aparelho | Sistema | Status |
+| --- | --- | :---: |
+| POCO X7 Pro | HyperOS 3 · Android 16 | ✅ |
+
+Testou em outro aparelho? Conta numa [issue](https://github.com/DevRaphas/Touch-Dz.7/issues).
 
 ## Instalação
 
@@ -26,18 +37,7 @@
 
 Para remover, desative ou desinstale o módulo e reinicie.
 
-## Requisitos
-
-- Root ou temp root com suporte a módulos
-- Android 9 ou superior
-
-| Aparelho | Sistema | Status |
-| --- | --- | :---: |
-| POCO X7 Pro | HyperOS 3 · Android 16 | ✅ |
-
-Testou em outro aparelho? Conta numa [issue](https://github.com/DevRaphas/Touch-Dz.7/issues).
-
-## Verificação
+## Verificação do download
 
 SHA-256 do `Touch-Dz.7.zip` v4:
 
@@ -53,7 +53,7 @@ O módulo instala um overlay estático (`com.dz7.touch`) em `/product/overlay` q
 
 </details>
 
-## Changelog
+## Histórico de versões
 
 Veja o [changelog.md](changelog.md).
 
